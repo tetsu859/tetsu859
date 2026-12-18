@@ -51,6 +51,9 @@ Yamalamak için program kurmana gerek yok: [tetsu859.com](https://tetsu859.com)'
 <img src="gif/b-dsi.gif" alt="DSi'de denendi">
 <img src="gif/b-itiraz.gif" alt="İTİRAZ!">
 <img src="gif/b-deadlock.gif" alt="Deadlock: Venator">
+<img src="gif/b-venator.gif" alt="Venator main">
+
+<img src="gif/d-venator.gif" alt="Venator, piksel çizim">
 
 <img src="gif/ayrac.gif" alt="" width="840">
 
