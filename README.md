@@ -45,11 +45,7 @@ Yamalamak için program kurmana gerek yok: [tetsu859.com](https://tetsu859.com)'
 ### ✦ rozetler ✦
 
 <a href="https://tetsu859.com"><img src="gif/b-dsturkce.gif" alt="DS Türkçe"></a>
-<img src="gif/b-romyok.gif" alt="ROM yok, yama var">
 <img src="gif/b-yz.gif" alt="yapay zeka çevirisi, elle denetlendi">
-<img src="gif/b-harf.gif" alt="Türkçe harfler var">
-<img src="gif/b-dsi.gif" alt="DSi'de denendi">
-<img src="gif/b-itiraz.gif" alt="İTİRAZ!">
 <img src="gif/b-deadlock.gif" alt="Deadlock">
 <img src="gif/b-venator.gif" alt="Venator">
 
