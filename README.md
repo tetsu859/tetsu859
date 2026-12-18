@@ -48,8 +48,9 @@ Yamalamak için program kurmana gerek yok: [tetsu859.com](https://tetsu859.com)'
 <img src="gif/b-yz.gif" alt="yapay zeka çevirisi, elle denetlendi">
 <img src="gif/b-deadlock.gif" alt="Deadlock">
 <img src="gif/b-venator.gif" alt="Venator">
+<img src="gif/b-asnodt.gif" alt="Bleach: As Nodt">
 
-<img src="gif/d-venator.gif" alt="Venator, piksel çizim">
+<img src="gif/d-venator.gif" alt="Venator, piksel çizim"> <img src="gif/d-asnodt.gif" alt="As Nodt, piksel çizim">
 
 <img src="gif/ayrac.gif" alt="" width="840">
 
