@@ -2,7 +2,7 @@
 
 <a href="https://tetsu859.com"><img src="profil.gif" alt="selam, ben tetsu. profilime hoş geldiniz." width="840"></a>
 
-<img src="gif/s-turkce.gif" alt="türkçe oyna!"> <img src="gif/s-suruyor.gif" alt="çeviri sürüyor"> <img src="gif/s-ds.gif" alt="iki ekran iyidir">
+<img src="gif/s-turkce.gif" alt="türkçe oyna!"> <img src="gif/s-suruyor.gif" alt="çeviri sürüyor"> <img src="gif/s-ds.gif" alt="iki ekran iyidir"> <img src="gif/s-deadlock.gif" alt="şu an: deadlock">
 
 <img src="gif/ayrac.gif" alt="" width="840">
 
@@ -50,6 +50,7 @@ Yamalamak için program kurmana gerek yok: [tetsu859.com](https://tetsu859.com)'
 <img src="gif/b-harf.gif" alt="Türkçe harfler var">
 <img src="gif/b-dsi.gif" alt="DSi'de denendi">
 <img src="gif/b-itiraz.gif" alt="İTİRAZ!">
+<img src="gif/b-deadlock.gif" alt="Deadlock: Venator">
 
 <img src="gif/ayrac.gif" alt="" width="840">
 
